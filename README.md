@@ -72,3 +72,7 @@ Exit 1 means a warning rather than a crash; inspect diagnostics. Files over the 
 Read [contributing](CONTRIBUTING.md) before changing the app, and [security/privacy](SECURITY.md) before supplying private data. Use synthetic fixtures for tests. No telemetry, paid API key, or account is required by the app itself. Dependencies, when present, are stated in Requirements.
 
 [MIT license](LICENSE), copyright 2026 netcodermike.
+
+## Service restart checks
+
+The linter now reports unsupported Restart values and accepts yes, true, on and 1 for RemainAfterExit when checking stop-only services.
